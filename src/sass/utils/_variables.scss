@@ -1,0 +1,43 @@
+// ── Colors ──
+$color-text:          #3F3B54;
+$color-text-muted:    #626072;
+$color-text-hover:    #1e1e2e;
+
+$color-accent:        #5073F1;
+$color-accent-extra:  #225DF7;
+
+$color-bg-hover:      #efecff;
+$color-bg-hover-light:#f5f5f8;
+
+$color-white:         #fff;
+$color-border:        #eeeeee;
+$color-border-light:  #f0f0f0;
+
+$color-cta-from:      #ED641D;
+$color-cta-to:        #F3BE43;
+$color-cta-mobile:    #F5840C;
+
+// ── Typography ──
+$font-primary:  'Plus Jakarta Sans', sans-serif;
+$font-nav:      'Montserrat', sans-serif;
+
+$font-size-nav: 14px;
+$line-height-nav: 20px;
+
+// ── Border radius ──
+$radius-xs: 6px;
+$radius-sm: 8px;
+$radius-md: 10px;
+$radius-lg: 12px;
+$radius-xl: 20px;
+$radius-pill: 30px;
+
+// ── Transitions ──
+$transition-fast: .15s;
+$transition-base: .2s;
+
+// ── Layout ──
+$header-height:       68px;
+$header-padding:      24px;
+$mobile-menu-width:   276px;
+$nav-item-gap:        24px;

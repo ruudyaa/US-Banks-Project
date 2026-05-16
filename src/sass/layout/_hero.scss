@@ -1,0 +1,204 @@
+@use '../utils/mixins' as *;
+@use '../utils/variables' as *;
+
+.hero {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 50% 80% at 0% 12%,  rgba(198, 232, 244, 1.0) 10%, transparent 70%),
+    radial-gradient(ellipse 50% 100% at -5% 10%, rgba(114, 131, 239, 0.70) 20%, transparent 50%),
+    radial-gradient(ellipse 45% 50% at -10% 60%,  rgba(198, 232, 244, 0.85) 20%, transparent 70%),
+    radial-gradient(ellipse 48% 50% at 108% 20%, rgba(234, 211, 254, 0.90) 20%, transparent 70%),
+    radial-gradient(ellipse 42% 100% at 115% 50%, rgba(114, 131, 239, 0.55) 25%, transparent 65%),
+    #ffffff;
+  padding: 72px 24px 0;
+  overflow: hidden;
+}
+
+.hero__inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.hero__text {
+  text-align: center;
+  max-width: 780px;
+  margin-bottom: 30px;
+  @include desktop {
+    max-width: 1246px;
+    margin-bottom: 72px;
+  }
+}
+
+.hero__title {
+  font-size: 31px;
+  line-height: 35px;
+  margin-bottom: 14px;
+  color: $color-text;
+  letter-spacing:-0.01em;
+  @include desktop {
+    margin-bottom: $nav-item-gap;
+    font-size: 42px;
+    line-height: 1.15;
+    letter-spacing: 0em;
+  }
+}
+
+.hero__title .accent { color: $color-accent; }
+
+.hero__subtitle {
+  margin-bottom: 14px;
+  font-size: 21px;
+  line-height: 25px;
+  font-weight: 600;
+  color: $color-text;
+  letter-spacing: 0em;
+  @include desktop {
+    white-space: nowrap;
+    margin-bottom: $nav-item-gap;
+    font-size: 24px;
+    line-height: 34px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+}
+
+.hero__desc {
+  margin-bottom: 14px;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  color: $color-text;
+  letter-spacing:-0.01em;
+  @include desktop {
+    margin-bottom: 8px;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+}
+
+.hero__desc-text {
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 400;
+  color: $color-text;
+  letter-spacing:-0.01em;
+  @include desktop {
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0.01em;
+  }
+}
+
+.hero__buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  gap: 14px;
+  @include desktop {
+    margin-bottom: 54px;
+    gap: 16px;
+  }
+}
+
+/* ── MOCKUP LIST ── */
+.hero__mockups {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 52px;
+  padding: 0;
+  margin: 0;
+}
+
+.hero__mockup-item {
+  border-radius: 24px 24px 24px 24px;
+  overflow: hidden;
+}
+
+.hero__mockup-item picture {
+  display: block;
+}
+
+.hero__mockup-img {
+  display: block;
+  width: 300px;
+  height: 258px;
+  object-fit: cover;
+}
+
+/* ── toggle button ── */
+.hero__mockups-toggle { display: none; }
+
+/* ── RESPONSIVE ── */
+
+@media (max-width: 640px) {
+  .hero { padding: 40px 16px 0; }
+
+  .hero__buttons {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 30px;
+  }
+  .hero__mockups-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 32px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: transform .2s;
+  }
+  .hero__mockups-toggle:hover { transform: scale(1.08); }
+
+  .toggle-plus,
+  .toggle-minus {
+    filter:
+      drop-shadow(7.11px 7.11px 7.11px rgba(62, 59, 81, 0.06))
+      drop-shadow(-7.11px 0px 7.11px rgba(62, 59, 81, 0.06));
+  }
+
+  .toggle-plus {
+    padding: 7.16px;
+    color: #fff;
+    border-radius: 7.16px;
+  }
+
+  .toggle-minus { 
+    display: none;
+    padding: 7.16px;
+    color: #fff;
+    border-radius: 7.16px;
+  }
+  .hero__mockups-toggle.is-open .toggle-plus { display: none; }
+  .hero__mockups-toggle.is-open .toggle-minus { display: block; }
+
+  .hero__mockups {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 30px;
+    @include desktop {
+      gap: 16px;
+      margin-bottom: 80px;
+    }
+  }
+  .hero__mockups.is-open {
+    display: flex;
+  }
+  .hero__mockup-item {
+    border-radius: 16px;
+  }
+  .hero__mockup-img {
+    width: 349px;
+    height: 258px;
+    @include desktop {
+      width: 300px;
+      height: 258px;
+    }
+  }
+}

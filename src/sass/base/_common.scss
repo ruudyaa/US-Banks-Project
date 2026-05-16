@@ -1,0 +1,61 @@
+@use '../utils/variables' as *;
+
+@font-face {
+  font-family: 'Montserrat';
+  src:
+    local('Montserrat Regular'),
+    url('../fonts/montserrat/montserrat-latin-400-normal.woff2') format('woff2'),
+    url('../fonts/montserrat/montserrat-latin-400-normal.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src:
+    local('Montserrat-Regular-Cyrillic'),
+    url('../fonts/montserrat/montserrat-cyrillic-400-normal.woff2') format('woff2'),
+    url('../fonts/montserrat/montserrat-cyrillic-400-normal.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src:
+    local('PlusJakartaSans-Regular'),
+    url('../fonts/plus-jakarta-sans/plus-jakarta-sans-v12-latin-regular.woff2') format('woff2'),
+    url('../fonts/plus-jakarta-sans/plus-jakarta-sans-latin-400.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-024F;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: local('PlusJakartaSans-SemiBold'),
+    url('../fonts/plus-jakarta-sans/plus-jakarta-sans-v12-latin-600.woff2') format('woff2'),
+    url('../fonts/plus-jakarta-sans/plus-jakarta-sans-latin-600.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: local('PlusJakartaSans-Bold'),
+    url('../fonts/plus-jakarta-sans/plus-jakarta-sans-v12-latin-700.woff2') format('woff2'),
+    url('../fonts/plus-jakarta-sans/plus-jakarta-sans-latin-700.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: $font-primary;
+  font-size: 24px;
+  color: $color-text;
+}

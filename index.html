@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Best US Banks</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="robots" content="noindex, nofollow">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./node_modules/modern-normalize/modern-normalize.css">
+    <link rel="stylesheet" href="./src/sass/index.css" />
+    <script type="module" src="./src/js/mobile-menu.js"></script>
+    <script type="module" src="./src/js/pictures-btn.js"></script>
+    <script type="module" src="./src/js/lending-slider.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="./index.html" lang="en" class="header__logo" title="Growexa logo">
+          <picture>
+            <source
+              srcset="
+                .src/images/logo/logo-desk@1x.png 1x,
+                ./src/images/logo/logo-desk@2x.png 2x"
+              media="(min-width: 1200px)">
+              <source
+                srcset="
+                ./src/images/logo/logo-mob@1x.png 1x,
+                ./src/images/logo/logo-mob@2x.png 2x"
+                media="(min-width: 480px)">
+            <img
+              srcset="
+                ./src/images/logo/logo-mob@1x.png 1x,
+                ./src/images/logo/logo-mob@2x.png 2x"
+              src="./src/images/logo/logo-mob@1x.png"
+              alt="Logo Growexa">
+          </picture>
+        </a>
+        <nav class="header__nav-wrapper">
+            <ul class="header__nav">
+              <li class="nav-dropdown">
+                <a href="#" class="header__nav-link">
+                  <svg class="icon-globe"><use href="./src/images/icons/icon-language.svg"></use></svg>
+                  USA
+                  <svg class="icon-arrow-down">
+                    <use href="./src/images/icons/icon-arrow-down.svg"></use>
+                  </svg>
+                </a>
+                <div class="nav-dropdown__menu" role="menu">
+                  <a href="#" class="nav-dropdown__item" role="menuitem"><span class="nav-dropdown__flag">🇩🇪</span>Germany</a>
+                  <a href="#" class="nav-dropdown__item" role="menuitem"><span class="nav-dropdown__flag">🇺🇦</span>Ukraine</a>
+                  <a href="#" class="nav-dropdown__item" role="menuitem"><span class="nav-dropdown__flag">🇬🇧</span>United Kingdom</a>
+                  <a href="#" class="nav-dropdown__item" role="menuitem"><span class="nav-dropdown__flag">🇫🇷</span>France</a>
+                  <a href="#" class="nav-dropdown__item" role="menuitem"><span class="nav-dropdown__flag">🇮🇳</span>India</a>
+                  <a href="#" class="nav-dropdown__item" role="menuitem"><span class="nav-dropdown__flag">🇪🇸</span>Spain</a>
+                </div>
+              </li>
+              <li><a href="#" class="header__nav-link">Use cases<svg class="icon-arrow-down"><use href="./src/images/icons/icon-arrow-down.svg"></use></svg></a></li>
+              <li><a href="#" class="header__nav-link">Products<svg class="icon-arrow-down"><use href="./src/images/icons/icon-arrow-down.svg"></use></svg></a></li>
+              <li><a href="#" class="header__nav-link">Resources<svg class="icon-arrow-down"><use href="./src/images/icons/icon-arrow-down.svg"></use></svg></a></li>
+              <li><a href="#" class="header__nav-link">Pricing</a></li>
+              <li><a href="#" class="header__nav-link">Company<svg class="icon-arrow-down"><use href="./src/images/icons/icon-arrow-down.svg"></use></svg></a></li>
+            </ul>
+            <div class="header__actions">
+              <a href="#" class="btn-login">Log In</a>
+              <a href="#" class="btn-cta">Start Free Trial</a>
+              <button class="header__burger" id="burgerBtn" aria-label="Open menu">
+                <img src="./src/images/icons/icon-menu.svg" alt="" width="24" height="24">
+              </button>
+            </div>
+        </nav>
+      </div>
+        <!-- Mobile Menu -->
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <div class="mobile-menu__header">
+          <a href="./index.html" lang="en" class="header__logo" title="Growexa logo">
+            <picture>
+              <source
+                srcset="
+                ./src/images/logo/logo-mob@1x.png 1x,
+                ./src/images/logo/logo-mob@2x.png 2x"
+                media="(min-width: 480px)">
+              <img
+                srcset="
+                  ./src/images/logo/logo-mob@1x.png 1x,
+                  ./src/images/logo/logo-mob@2x.png 2x"
+                src="./src/images/logo/logo-mob@1x.png"
+                alt="Logo Growexa">
+            </picture>
+          </a>
+          <button class="mobile-menu__close" id="closeMenu" aria-label="Close menu">
+            <img src="./src/images/icons/icon-x-mark.svg" alt="" width="24" height="24">
+          </button>
+        </div>
+        <a href="#" class="mobile-menu__link">Use cases</a>
+        <a href="#" class="mobile-menu__link">Products</a>
+        <a href="#" class="mobile-menu__link">Resources</a>
+        <a href="#" class="mobile-menu__link">Pricing</a>
+        <a href="#" class="mobile-menu__link">Company</a>
+        <a href="#" class="mobile-menu__link">Log In</a>
+        <a href="#" class="mobile-menu__link mobile-menu__link--cta">Start Free Trial</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title">
+            Best <span class="accent">US banks</span> for small business loans
+          </h1>
+          <p class="hero__subtitle">
+            Compare lenders, understand approval requirements, and prepare your business for financing
+          </p>
+          <p class="hero__desc">
+            Banks don't approve business loans based on ideas — they approve structured, financially clear businesses.
+          </p>
+          <p class="hero__desc-text">
+            This section helps you understand how US lending works, compare banks, and prepare everything needed for approval.
+          </p>
+        </div>
+          <div class="hero__buttons">
+            <a href="#" class="btn-primary">Create a Loan-Ready Business Plan</a>
+            <a href="#" class="btn-outline">Check Loan Readiness.<span class="free-tag">(Free)</span></a>
+          </div>
+        <ul class="hero__mockups" id="mockupsList">
+          <li class="hero__mockup-item">
+            <picture>
+              <source
+                srcset="./src/images/hero/hero_first_img@1x.png 1x, ./src/images/hero/hero_first_img@2x.png 2x"
+                media="(min-width: 1200px)"
+              />
+              <source
+                srcset="./src/images/hero/hero_first_img-mob@1x.png 1x, ./src/images/hero/hero_first_img-mob@2x.png 2x"
+                media="(min-width: 480px)"
+              />
+              <img
+                src="./src/images/hero/hero_first_img-mob@1x.png"
+                srcset="./src/images/hero/hero_first_img-mob@1x.png 1x, ./src/images/hero/hero_first_img-mob@2x.png 2x"
+                alt="Compare lenders"
+                class="hero__mockup-img"
+              />
+            </picture>
+          </li>
+          <li class="hero__mockup-item">
+            <picture>
+              <source
+                srcset="./src/images/hero/hero_second_img@1x.png 1x, ./src/images/hero/hero_second_img@2x.png 2x"
+                media="(min-width: 1200px)"
+              />
+              <source
+                srcset="./src/images/hero/hero_second_img-mob@1x.png 1x, ./src/images/hero/hero_second_img-mob@2x.png 2x"
+                media="(min-width: 480px)"
+              />
+              <img
+                src="./src/images/hero/hero_second_img-mob@1x.png"
+                srcset="./src/images/hero/hero_second_img-mob@1x.png 1x, ./src/images/hero/hero_second_img-mob@2x.png 2x"
+                alt="Understand requirements"
+                class="hero__mockup-img"
+              />
+            </picture>
+          </li>
+          <li class="hero__mockup-item">
+            <picture>
+              <source
+                srcset="./src/images/hero/hero_third_img@1x.png 1x, ./src/images/hero/hero_third_img@2x.png 2x"
+                media="(min-width: 1200px)"
+              />
+              <source
+                srcset="./src/images/hero/hero_third_img-mob@1x.png 1x, ./src/images/hero/hero_third_img-mob@2x.png 2x"
+                media="(min-width: 480px)"
+              />
+              <img
+                src="./src/images/hero/hero_third_img-mob@1x.png"
+                srcset="./src/images/hero/hero_third_img-mob@1x.png 1x, ./src/images/hero/hero_third_img-mob@2x.png 2x"
+                alt="Prepare your business"
+                class="hero__mockup-img"
+              />
+            </picture>
+          </li>
+        </ul>
+        <button class="hero__mockups-toggle" id="mockupsToggle" aria-expanded="false" aria-label="Show mockup images">
+          <img class="toggle-plus" src="./src/images/icons/icon-plus.svg" alt="" width="48" height="48">
+          <img class="toggle-minus" src="./src/images/icons/icon-minus.svg" alt="" width="48" height="48">
+        </button>
+      </div>
+    </section>
+    <section class="lending">
+      <div class="container lending__inner">
+        <div class="lending__intro">
+          <h2 class="lending__title"><span class="accent">Lending</span> Requirements in the USA</h2>
+          <p class="lending__desc">Business lending in the United States follows structured underwriting standards that most commercial banks apply consistently. While specific criteria vary by lender and loan program, applicants are generally expected to demonstrate financial stability, operational history, and a clear repayment strategy.</p>
+        </div>
+        <div class="lending__card">
+          <p class="lending__card-label">Typical requirements for U.S. business loans include:</p>
+          <div class="lending__slider" id="lendingSlider">
+            <div class="lending__slide is-active">
+              <ul class="lending__list">
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-date.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">an established operating business (often 1–2+ years)</p>
+                </li>
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-folders.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">verifiable revenue and financial records</p>
+                </li>
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-laptop.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">business and personal credit review</p>
+                </li>
+              </ul>
+            </div>
+            <div class="lending__slide">
+              <ul class="lending__list">
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-doc.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">documented purpose of the loan</p>
+                </li>
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-graph-up.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">ability to demonstrate repayment capacity</p>
+                </li>
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-id.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">U.S. business registration and tax identification (EIN)</p>
+                </li>
+              </ul>
+            </div>
+            <div class="lending__slide">
+              <ul class="lending__list">
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-search.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">financial statements and tax returns</p>
+                </li>
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-pin.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">collateral for certain loan types</p>
+                </li>
+                <li class="lending__item">
+                  <div class="lending__icon"><img src="./src/images/icons/icon-book.svg" alt="" width="22" height="22"></div>
+                  <p class="lending__item-text">compliance with industry and regulatory standards</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="lending__dots">
+            <button class="lending__dot is-active" data-slide="0" aria-label="Slide 1"></button>
+            <button class="lending__dot" data-slide="1" aria-label="Slide 2"></button>
+            <button class="lending__dot" data-slide="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+        <div class="lending__cta-wrap">
+          <a href="#" class="lending__cta-btn">Check Loan Readiness <span class="lending__free">Free</span></a>
+          <div class="lending__badges">
+            <span class="lending__badge">
+              <span class="lending__badge-icon"><img src="./src/images/icons/icon-stroke.svg" alt=""></span>
+              Takes 3–5 minutes
+            </span>
+            <span class="lending__badge">
+              <span class="lending__badge-icon"><img src="./src/images/icons/icon-stroke.svg" alt=""></span>
+              No signup required
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

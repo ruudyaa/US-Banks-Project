@@ -1,0 +1,127 @@
+@use '../utils/variables' as *;
+
+/* ── Base Button ── */
+%btn-base {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  border: none;
+  transition: background $transition-base, transform $transition-fast, box-shadow $transition-base;
+}
+
+/* ── Primary (filled accent) ── */
+.btn-primary {
+  @extend %btn-base;
+  padding: 16px 18px;
+  font-size: 18px;
+  line-height: $line-height-nav;
+  font-family: $font-primary;
+  color: $color-white;
+  background: $color-accent;
+  border-radius: $radius-xl;
+
+  @media (min-width: 1200px) {
+    padding: 16px 38px;
+  }
+
+  &:hover {
+    background: #3A6EF0;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(79, 126, 247, .45);
+  }
+}
+
+/* ── Outline (border accent) ── */
+.btn-outline {
+  @extend %btn-base;
+  padding: 16px 18px;
+  font-size: 18px;
+  line-height: $line-height-nav;
+  font-family: $font-primary;
+  color: $color-accent;
+  background: transparent;
+  border: 1.5px solid $color-accent;
+  border-radius: $radius-xl;
+
+  @media (min-width: 1200px) {
+    padding: 16px 38px;
+  }
+
+  &:hover {
+    background: rgba(79, 126, 247, .07);
+    transform: translateY(-2px);
+  }
+
+  .free-tag {
+    color: $color-cta-mobile;
+    margin-left: 4px;
+  }
+}
+
+/* ── Login (text button) ── */
+.btn-login {
+  padding: 8px $nav-item-gap;
+  font-size: $font-size-nav;
+  font-weight: 600;
+  line-height: $line-height-nav;
+  color: $color-text-muted;
+  border-radius: $radius-sm;
+  background-color: transparent;
+  border-bottom: 2px solid transparent;
+  transition: color $transition-base;
+
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+/* ── CTA (gradient) ── */
+.btn-cta {
+  @extend %btn-base;
+  padding: 8px 12px;
+  font-size: $font-size-nav;
+  font-weight: 600;
+  line-height: $line-height-nav;
+  color: $color-white;
+  background: linear-gradient(90deg, $color-cta-from 0%, $color-cta-to 100%);
+  border-radius: $radius-sm;
+
+  &:hover {
+    background: linear-gradient(90deg, #f0752e 0%, #f5c85a 100%);
+    transform: translateY(-1px);
+  }
+}
+
+/* ── CTA outline (lending) ── */
+.lending__cta-btn {
+  @extend %btn-base;
+  padding: 16px 68.5px;
+  font-size: 18px;
+  line-height: $line-height-nav;
+  font-weight: 700;
+  color: $color-accent-extra;
+  border: 1.3px solid $color-accent-extra;
+  border-radius: $radius-pill;
+  margin-bottom: 16px;
+
+  &:hover {
+    background: rgba(80, 115, 241, 0.05);
+  }
+}
+
+.lending__free {
+  color: $color-cta-mobile;
+  margin-left: 5px;
+}
+
+/* ── Mobile responsive ── */
+@media (max-width: 640px) {
+  .btn-primary,
+  .btn-outline {
+    padding: 12px 22px;
+    font-size: $font-size-nav;
+  }
+}
